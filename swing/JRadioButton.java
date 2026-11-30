@@ -20,7 +20,11 @@ public class Main {
         group.add(radioButton2);
 
         // ActionListener 등록
-        ActionListener radioButtonListener = new ActionListener() {};
+        ActionListener radioButtonListener = new ActionListener() {
+            public void actionPerformed(ActionEvent e) {
+                System.out.println("selected: " + ((JRadioButton) ))
+            }
+        };
 
         //프레임을 표시
         frame.setVisible(true);
