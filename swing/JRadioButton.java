@@ -28,6 +28,8 @@ public class Main {
         radioButton1.addActionListener(radioButtonListener);
         radioButton2.addActionListener(radioButtonListener);
 
+        frame.add(radioButton1);
+        frame.add(radioButton2);
         //프레임을 표시
         frame.setVisible(true);
     }
