@@ -19,6 +19,9 @@ public class Main {
         group.add(radioButton1);
         group.add(radioButton2);
 
+        // ActionListener 등록
+        ActionListener radioButtonListener = new ActionListener() {};
+
         //프레임을 표시
         frame.setVisible(true);
     }
