@@ -22,9 +22,11 @@ public class Main {
         // ActionListener 등록
         ActionListener radioButtonListener = new ActionListener() {
             public void actionPerformed(ActionEvent e) {
-                System.out.println("selected: " + ((JRadioButton) ))
+                System.out.println("selected: " + ((JRadioButton) e.getSource()).getText());
             }
         };
+        radioButton1.addActionListener(radioButtonListener);
+        radioButton2.addActionListener(radioButtonListener);
 
         //프레임을 표시
         frame.setVisible(true);
