@@ -14,6 +14,10 @@ public class Main {
         JRadioButton radioButton1 = new JRadioButton("groomi option 1");
         JRadioButton radioButton2 = new JRadioButton("groomi option 2");
 
+        //ButtonGroup 생성 및 라디오 버튼 추가
+        ButtonGroup group = new ButtonGroup();
+        group.add(radioButton1);
+        group.add(radioButton2);
 
         //프레임을 표시
         frame.setVisible(true);
