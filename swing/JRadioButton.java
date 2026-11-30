@@ -11,6 +11,7 @@ public class Main {
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 
         //JRadioButton 생성
+        JRadioButton radioButton1 = new JRadioButton("groomi option 1");
 
 
         //프레임을 표시
