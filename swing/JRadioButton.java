@@ -12,6 +12,7 @@ public class Main {
 
         //JRadioButton 생성
         JRadioButton radioButton1 = new JRadioButton("groomi option 1");
+        JRadioButton radioButton2 = new JRadioButton("groomi option 2");
 
 
         //프레임을 표시
