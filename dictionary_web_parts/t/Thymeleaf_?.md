@@ -29,14 +29,13 @@
 ```
 * 단점: 거짓일 때 클릭하면 화면 최상단으로 스크롤이 올라가는 등 원치 않는 동작이 발생할 수 있습니다.
 
-3. th:block과 th:if / th:unless 분리
+# th:block과 th:if / th:unless 분리
 
-링크가 있을 때와 없을 때 태그 구조나 CSS 클래스가 아예 달라져야 한다면 태그를 분리하는 것이 좋습니다.
-html
+# 링크가 있을 때와 없을 때 태그 구조나 CSS 클래스가 아예 달라져야 한다면 태그를 분리하는 것이 좋습니다.
+```html
 <!-- 값이 있을 때: a 태그 렌더링 -->
 <a th:if="${targetUrl != null}" th:href="@{${targetUrl}}" class="active-link">상세보기</a>
 
 <!-- 값이 없을 때: span 태그로 대체 -->
 <span th:unless="${targetUrl != null}" class="disabled-text">상세보기</span>
-코드를 사용할 때는 주의가 필요합니다.
-혹시 model에 담겨 오는 데이터의 타입(단순 URL 문자열, 객체, Boolean 플래그 등)이나 링크가 없을 때의 UI 처리 방식(비활성화 스타일 적용, 태그 변경 등)을 알려주시면 상황에 딱 맞는 코드로 수정해 드릴 수 있습니다.
+```
