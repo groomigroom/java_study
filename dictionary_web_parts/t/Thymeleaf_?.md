@@ -18,6 +18,10 @@
 <!-- 특정 조건(예: isActive가 true일 때)에만 고정된 경로로 href 생성 -->
 <a th:href="${isActive} ? @{/board/detail(id=${item.id})}">상세보기</a>
 ```
+```java
+String getName = (principal != null) ? principal.getName() : null;
+//위에꺼 같이 할 때는 미리 null 검사해야 함
+```
 * 장점: 조건이 거짓이면 <a> 태그만 남고 href 속성이 완전히 사라지므로, 클릭해도 페이지가 이동하거나 새로고침되지 않습니다.
 * 주의: @{...} 내부에 직접 조건문을 넣는 것이 아니라, @{...} 바깥에서 조건을 판별해야 합니다.
 
