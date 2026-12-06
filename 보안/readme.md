@@ -1,3 +1,6 @@
+https://www.youtube.com/watch?v=kbM8SuP41LA&list=PLhBm8ObOpeELLcr_vUC1AiWWkAMIFBlxw&index=3
+* 3분 40초부터 보기
+
 # 찾을거들
 ```
 제 1과목
