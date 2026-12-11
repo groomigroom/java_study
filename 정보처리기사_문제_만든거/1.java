@@ -18,5 +18,6 @@ class GroomiClass {
 public class Main {
     public static void main(String[] args) {
       GroomiClass gooroomiii = new GroomiClass(11, 1.1);
+      GroomiClass googoogoGo = new GroomiClass();
     }
 }
