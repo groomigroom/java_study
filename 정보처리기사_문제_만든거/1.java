@@ -46,6 +46,6 @@ public class Main {
         firstHap += googoogoGo.getDou1();
       }
 
-      System.out.println(firstHap);
+      System.out.printf("%.1f", firstHap);
     }
 }
