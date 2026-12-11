@@ -23,6 +23,8 @@ class GroomiClass {
     this.num1 = num1;
     this.dou1 = dou1;
   }
+
+  public getNum1() {}
 }
 
 public class Main {
@@ -31,5 +33,6 @@ public class Main {
       GroomiClass googoogoGo = new GroomiClass();
       GroomiClass gogoruggogoG = new GroomiClass(111);
       GroomiClass godoingGo = new GroomiClass(2.33);
+      for (int i = 0; i < gooroomiii)
     }
 }
