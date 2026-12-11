@@ -45,6 +45,11 @@ public class Main {
       for (int i = 0; i < gooroomiii.getNum1(); i++) {
         firstHap += googoogoGo.getDou1();
         firstHap -= gogoruggogoG.getDou1();
+        if (firstHap >= 0) {
+          firstHap -= godoingGo.getNum1();
+        } else {
+          firstHap += godoingGo.getNum1();
+        }
       }
 
 
