@@ -6,11 +6,12 @@ class GroomiClass {
 
   public GroomiClass(int num1, double dou1) {
     this.num1 = num1;
+    this.dou1 = dou1;
   }
 }
 
 public class Main {
     public static void main(String[] args) {
-      
+      GroomiClass gooroomiii = new GroomiClass(11, 1.1);
     }
 }
