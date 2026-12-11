@@ -59,8 +59,8 @@ public class Main {
       int secondHap = 0;
 
       for (int j = 0; j < 5; j++) {
-
-        secondHap += gooroomiii.getNum1() - googoogoGo.getNum1() + ;
+        gogoruggogoG.setNum1(j);
+        secondHap += gooroomiii.getNum1() - googoogoGo.getNum1() + gogoruggogoG.getNum1() * godoingGo.getNum1();
       }
 
       System.out.printf("%.1f", firstHap);
