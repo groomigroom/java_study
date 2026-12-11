@@ -14,6 +14,11 @@ class GroomiClass {
     this.dou1 = 3.223;
   }
 
+  public GroomiClass(double dou1) {
+    this.num1 = 232;
+    this.dou1 = dou1;
+  }
+
   public GroomiClass(int num1, double dou1) {
     this.num1 = num1;
     this.dou1 = dou1;
@@ -24,5 +29,7 @@ public class Main {
     public static void main(String[] args) {
       GroomiClass gooroomiii = new GroomiClass(11, 1.1);
       GroomiClass googoogoGo = new GroomiClass();
+      GroomiClass gogoruggogoG = new GroomiClass(111);
+      GroomiClass godoingGo = new GroomiClass(2.33);
     }
 }
