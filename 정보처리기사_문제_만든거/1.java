@@ -63,6 +63,8 @@ public class Main {
         secondHap += gooroomiii.getNum1() - googoogoGo.getNum1() + gogoruggogoG.getNum1() * godoingGo.getNum1();
       }
 
-      System.out.printf("%.1f", firstHap);
+      secondHap = 0;
+
+      System.out.printf("%.1f", firstHap * secondHap);
     }
 }
