@@ -27,6 +27,10 @@ class GroomiClass {
   public int getNum1() {
     return num1;
   }
+
+  public double getDou1() {
+    return dou1;
+  }
 }
 
 public class Main {
@@ -35,8 +39,13 @@ public class Main {
       GroomiClass googoogoGo = new GroomiClass();
       GroomiClass gogoruggogoG = new GroomiClass(111);
       GroomiClass godoingGo = new GroomiClass(2.33);
+
+      double firstHap = 0.1;
+
       for (int i = 0; i < gooroomiii.getNum1(); i++) {
-        
+        firstHap += googoogoGo.getDou1();
       }
+
+      System.out.println(firstHap);
     }
 }
