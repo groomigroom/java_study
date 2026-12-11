@@ -35,7 +35,7 @@ class GroomiClass {
 
 public class Main {
     public static void main(String[] args) {
-      GroomiClass gooroomiii = new GroomiClass(11, 1.1);
+      GroomiClass gooroomiii = new GroomiClass(3, 1.1);
       GroomiClass googoogoGo = new GroomiClass();
       GroomiClass gogoruggogoG = new GroomiClass(111);
       GroomiClass godoingGo = new GroomiClass(2.33);
@@ -44,7 +44,10 @@ public class Main {
 
       for (int i = 0; i < gooroomiii.getNum1(); i++) {
         firstHap += googoogoGo.getDou1();
+        firstHap -= gogoruggogoG.getDou1();
       }
+
+
 
       System.out.printf("%.1f", firstHap);
     }
