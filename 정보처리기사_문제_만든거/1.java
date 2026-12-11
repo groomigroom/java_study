@@ -24,6 +24,10 @@ class GroomiClass {
     this.dou1 = dou1;
   }
 
+  public void setNum1(int numnum) {
+    this.num1 = numnum;
+  }
+
   public int getNum1() {
     return num1;
   }
@@ -55,7 +59,8 @@ public class Main {
       int secondHap = 0;
 
       for (int j = 0; j < 5; j++) {
-        secondHap += gooroomiii.getNum1();
+
+        secondHap += gooroomiii.getNum1() - googoogoGo.getNum1() + ;
       }
 
       System.out.printf("%.1f", firstHap);
