@@ -52,7 +52,11 @@ public class Main {
         }
       }
 
+      int secondHap = 0;
 
+      for (int j = 0; j < 5; j++) {
+        secondHap += gooroomiii.getNum1();
+      }
 
       System.out.printf("%.1f", firstHap);
     }
