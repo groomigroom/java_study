@@ -9,6 +9,11 @@ class GroomiClass {
     this.dou1 = 2.3;
   }
 
+  public GroomiClass(int num1) {
+    this.num1 = num1;
+    this.dou1 = 3.223;
+  }
+
   public GroomiClass(int num1, double dou1) {
     this.num1 = num1;
     this.dou1 = dou1;
