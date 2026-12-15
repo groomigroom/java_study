@@ -26,8 +26,12 @@ public class Main {
         }
         
       }
-      for(int i = 0; i < arr2.length; i++) {
-        System.out.println(arr2[i]);
-      }
+      // for(int i = 0; i < arr2.length; i++) {
+      //   System.out.println(arr2[i]);
+      // }
+
+      Calculator groomi1 = new Calculator();
+
+      groomi1.plus(arr1, arr2);
     }
 }
