@@ -9,5 +9,8 @@ public class Main {
       arr1[3] = 4;
       arr1[4] = 5;
       arr1[5] = 22;
+      for(int i = 0; i < arr1.length; i++) {
+        System.out.println(arr1[i]);
+      }
     }
 }
