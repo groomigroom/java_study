@@ -13,7 +13,9 @@ public class Main {
       for(int j = 0; j < arr2.length; j++) {
         if (j < 7) {
           arr2[j] = j + 1.1;
-        } else {
+        } else if (j < 9) {
+          arr2[j] = j + 1.23;
+        }else {
           arr2[j] = 23.4 + j;
         }
         
