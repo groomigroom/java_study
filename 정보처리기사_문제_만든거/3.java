@@ -29,6 +29,8 @@ public class Main {
         }
         
       }
+
+
       // for(int i = 0; i < arr2.length; i++) {
       //   System.out.println(arr2[i]);
       // }
@@ -37,5 +39,7 @@ public class Main {
 
       double plusGroom1Number = groomi1.plus(arr1, arr2);
       double plusGroom1Number2 = groomi1.plus2(arr1, arr2);
+
+      System.out.println(plusGroom1Number + plusGroom1Number2);
     }
 }
