@@ -4,8 +4,8 @@ class Calculator{
   public double plus (int[] arr1, double[] arr2) {
     return arr1[arr1.length-2] + arr2[arr2.length-3];
   }
-  public void plus2 (int[] arr3, double[] arr4) {
-
+  public double plus2 (int[] arr3, double[] arr4) {
+    return arr3[arr3.length-4] + arr4[arr4.length-8];
   }
 }
 
@@ -36,5 +36,6 @@ public class Main {
       Calculator groomi1 = new Calculator();
 
       groomi1.plus(arr1, arr2);
+      groomi1.plus2(arr1, arr2);
     }
 }
