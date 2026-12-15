@@ -35,7 +35,7 @@ public class Main {
 
       Calculator groomi1 = new Calculator();
 
-      groomi1.plus(arr1, arr2);
-      groomi1.plus2(arr1, arr2);
+      double plusGroom1Number = groomi1.plus(arr1, arr2);
+      double plusGroom1Number2 = groomi1.plus2(arr1, arr2);
     }
 }
