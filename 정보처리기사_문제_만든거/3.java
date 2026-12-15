@@ -1,8 +1,11 @@
 import java.util.*;
 
 class Calculator{
-  public void plus (int[] arr1, double[] arr2) {
-    System.out.println(arr1[arr1.length-2] + arr2[arr2.length-3]);
+  public double plus (int[] arr1, double[] arr2) {
+    return arr1[arr1.length-2] + arr2[arr2.length-3];
+  }
+  public void plus2 (int[] arr3, double[] arr4) {
+
   }
 }
 
