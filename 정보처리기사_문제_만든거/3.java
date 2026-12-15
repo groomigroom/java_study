@@ -11,7 +11,12 @@ public class Main {
       arr1[5] = 22;
       double[] arr2 = new double[12];
       for(int j = 0; j < arr2.length; j++) {
-        arr2[j] = j + 1.1;
+        if (j < 7) {
+          arr2[j] = j + 1.1;
+        } else {
+          arr2[j] = 23.4 + j;
+        }
+        
       }
       for(int i = 0; i < arr2.length; i++) {
         System.out.println(arr2[i]);
