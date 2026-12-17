@@ -1,0 +1,21 @@
+아니요, 공기계로 웹서버를 만들 때 루팅은 필수가 아닙니다. Termux 같은 앱을 쓰거나 웹서버 앱을 설치하면 루팅 없이도 충분히 띄울 수 있어요. [1] (https://best-onedevyjuns.tistory.com/33), [2] (https://www.facebook.com/groups/codingeverybody/posts/3852000461507128/)
+
+루팅 없이 쓰는 방법
+
+• Termux 기반 구축: 리눅스 환경을 올려 Nginx, Apache, Node.js, Python 서버 등을 띄우는 방식입니다. SSH로 접속해 관리하기 편합니다.
+• 안드로이드 웹서버 앱 활용: 별도 리눅스 세팅 없이 앱 내에서 바로 HTTP 서버를 여는 방식입니다. [1] (https://best-onedevyjuns.tistory.com/33)
+
+루팅이 꼭 필요해지는 경우
+
+• 1024번 이하 포트 직접 바인딩: 일반 사용자 권한으로는 80·443 포트를 바로 못 여는 경우가 많아, 루팅이 없다면 8080/8000 같은 포트를 쓰고 공유기 포트포워딩으로 연결하는 편이 흔합니다.
+• 커널·시스템 레벨 제어: 방화벽/네트워크 모듈 수정이나 chroot 계열 환경(예: 과거 Linux Deploy 방식)을 깊게 쓰려 할 때. [1] (https://blog.naver.com/id8436/223437972586?viewType=pc), [2] (https://webdevelop.tistory.com/1), [3] (https://www.youtube.com/watch?v=Kc5rVdc9R-o&t=88)
+
+현실적으로 신경 써야 할 점
+
+• 외부 접속: 공유기 포트포워딩(또는 터널링) 설정이 필요합니다.
+• 전원·발열·절전: 24시간 켜두면 배터리 스웰링 위험이 있으니 절전/Wi-Fi 유지 설정과 발열 관리가 중요합니다. [1] (https://blog.naver.com/id8436/223437972586?viewType=pc), [2] (https://best-onedevyjuns.tistory.com/33), [3] (https://webdevelop.tistory.com/1), [4] (https://www.youtube.com/watch?v=Kc5rVdc9R-o&t=88)
+공유기에서 외부 접속을 열 때 필요한 포트포워딩 개념을 먼저 짚고 싶다면 아래 영상이 도움이 됩니다:
+구축 방향을 더 구체적으로 잡아드릴 수 있도록 아래 정보를 알려주세요:
+• 띄우려는 스택 (정적 HTML, Node.js, Python, Java/Spring Boot 등)
+• 접속 범위 (집 내부 테스트용인지 외부 공개용인지)
+• 공기계 OS 및 대략적인 사양
