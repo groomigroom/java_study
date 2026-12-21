@@ -1,3 +1,7 @@
+1강
+
+웹 서버 로그부터 정리하기
+
 https://www.youtube.com/watch?v=kbM8SuP41LA&list=PLhBm8ObOpeELLcr_vUC1AiWWkAMIFBlxw&index=3
 * 3분 40초부터 보기
 
