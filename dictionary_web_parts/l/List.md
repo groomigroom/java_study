@@ -35,3 +35,70 @@ List<String> list = new LinkedList<>();
 -------------------------
 
 # 자바 List 사용법 빈 List 만든 후에 객체들을 하나씩 List에 담는 법?
+
+자바에서 빈 List를 생성한 후 객체를 하나씩 담으려면 new ArrayList<>()로 리스트를 초기화하고 .add() 메서드를 사용하면 됩니다.
+
+1. 기본 사용법 (문자열이나 기본 객체 담기)
+
+List는 인터페이스이므로 실제 구현체인 ArrayList로 객체를 생성해야 합니다.
+java
+import java.util.ArrayList;
+import java.util.List;
+
+public class Main {
+    public static void main(String[] args) {
+        // 1. 빈 List 생성 (< > 안에 담을 객체의 타입을 지정)
+        List<String> list = new ArrayList<>();
+
+        // 2. .add() 메서드로 객체 하나씩 담기
+        list.add("첫 번째 아이템");
+        list.add("두 번째 아이템");
+        list.add("세 번째 아이템");
+
+        // 3. 확인 (출력: [첫 번째 아이템, 두 번째 아이템, 세 번째 아이템])
+        System.out.println(list);
+    }
+}
+코드를 사용할 때는 주의가 필요합니다.
+
+2. 직접 만든 클래스(DTO, Entity 등) 객체 담기
+
+직접 정의한 클래스의 인스턴스를 생성해서 담을 때도 방법은 동일합니다.
+java
+import java.util.ArrayList;
+import java.util.List;
+
+class User {
+    String name;
+    int age;
+
+    User(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        // 1. User 객체를 담을 빈 List 생성
+        List<User> userList = new ArrayList<>();
+
+        // 2. 객체를 생성해서 하나씩 추가
+        User user1 = new User("김철수", 25);
+        userList.add(user1);
+
+        // 변수에 담지 않고 바로 생성하면서 추가도 가능
+        userList.add(new User("이영희", 28));
+    }
+}
+코드를 사용할 때는 주의가 필요합니다.
+
+💡 자주 쓰는 관련 메서드
+
+• 특정 위치에 추가: list.add(0, "맨 앞 아이템"); (0번 인덱스에 삽입하고 기존 요소들은 뒤로 밀림)
+• 요소 꺼내기: list.get(0); (0번 인덱스의 객체 반환)
+• 개수 확인: list.size(); (담긴 객체의 총개수 반환)
+• 비어있는지 확인: list.isEmpty(); (비어있으면 true 반환)
+혹시 리스트를 다루면서 추가로 필요한 기능이 있으신가요?
+반복문(for문, Stream)을 통해 객체를 동적으로 담는 방법담은 리스트를 정렬하거나 특정 조건으로 필터링하는 방법
+알려주시면 해당 부분에 맞춘 예제 코드를 작성해 드릴 수 있습니다.
